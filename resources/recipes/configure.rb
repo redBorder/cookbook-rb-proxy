@@ -173,7 +173,7 @@ end
 
 rbnmsp_config 'Configure redborder-nmsp' do
   memory node['redborder']['memory_services']['redborder-nmsp']['memory']
-  flow_nodes node.run_state['sensors_info_all']['flow-sensor']
+  flow_nodes node.run_state['proxy_flow_nodes']
   hosts node['redborder']['zookeeper']['zk_hosts']
   mode 'proxy'
   if proxy_services['redborder-nmsp']
