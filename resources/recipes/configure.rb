@@ -177,7 +177,7 @@ rbnmsp_config 'Configure redborder-nmsp' do
   hosts node['redborder']['zookeeper']['zk_hosts']
   mode 'proxy'
   if proxy_services['redborder-nmsp']
-    action :add
+    action [:add, :configure_keys]
   else
     action [:remove]
   end
