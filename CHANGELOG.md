@@ -1,6 +1,11 @@
 cookbook-rb-proxy CHANGELOG
 ===============
 
+## 7.2.0
+
+  - José Jiménez
+    - [975c013] Replace logstash with redborder-vortex
+
 ## 7.1.0
 
   - Miguel Negrón
