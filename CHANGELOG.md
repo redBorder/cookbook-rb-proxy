@@ -1,6 +1,21 @@
 cookbook-rb-proxy CHANGELOG
 ===============
 
+## 7.2.0
+
+  - José Jiménez
+    - [975c013] Replace logstash with redborder-vortex
+
+## 7.1.0
+
+  - Miguel Negrón
+    - [57acd3a] Merge pull request #125 from redBorder/improvement/#27281_redborder_nmsp
+  - manegron
+    - [57acd3a] Merge pull request #125 from redBorder/improvement/#27281_redborder_nmsp
+    - [b19e1ce] Configure nmsp keys different for proxy and manager
+    - [2b08a4f] Dont configure nmsp keys in add action in proxy
+    - [981e4f3] Adapt how we pass sensors flow to nmsp service
+
 ## 7.0.0
 
   - Miguel Negrón
