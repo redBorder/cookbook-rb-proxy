@@ -1,6 +1,14 @@
 cookbook-rb-proxy CHANGELOG
 ===============
 
+## 7.3.0
+
+  - Miguel Negrón
+    - [f0c8795] Merge pull request #127 from redBorder/rework_scanner_module
+  - manegron
+    - [f0c8795] Merge pull request #127 from redBorder/rework_scanner_module
+    - [4903bee] New scanner
+
 ## 7.2.0
 
   - José Jiménez
