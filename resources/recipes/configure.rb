@@ -263,6 +263,8 @@ rbsat_config 'Configure redborder-satellite' do
   # redborder-webui backs up devices behind this proxy over SSH through
   # redborder-proxy's rb_device_shell, which every proxy has
   device_shell true
+  # vulnerability scans of the scanner sensors created on this proxy
+  scanner (node.run_state['sensors_info_all']['scanner-sensor'] || []).any?
   auth_token hub_registration['registration_token'].to_s
   if proxy_services['redborder-satellite']
     action [:add]
