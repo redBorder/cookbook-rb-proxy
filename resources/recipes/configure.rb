@@ -188,9 +188,23 @@ rb_vortex_config 'Configure redborder-vortex' do
   end
 end
 
+# redborder-syslog2kafka receives the syslog of the vault sensors on 514 and rsyslog keeps only the local logs.
+# rsyslog goes first: it restarts at the end of its action, freeing 514 before redborder-syslog2kafka starts
 rsyslog_config 'Configure rsyslog' do
   vault_nodes node.run_state['sensors_info_all']['vault-sensor']
+  remote_input !proxy_services['redborder-syslog2kafka']
   if proxy_services['rsyslog']
+    action [:add]
+  else
+    action [:remove]
+  end
+end
+
+rb_syslog2kafka_config 'Configure redborder-syslog2kafka' do
+  if proxy_services['redborder-syslog2kafka']
+    vault_nodes node.run_state['sensors_info_all']['vault-sensor']
+    bind_ips [node['ipaddress']]
+    memory node['redborder']['memory_services']['redborder-syslog2kafka']['memory']
     action [:add]
   else
     action [:remove]
