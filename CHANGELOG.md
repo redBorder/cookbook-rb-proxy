@@ -1,6 +1,14 @@
 cookbook-rb-proxy CHANGELOG
 ===============
 
+## 7.4.0
+
+  - Miguel Negrón
+    - [e54cc6a] Merge pull request #129 from redBorder/improvement/#27550_add_redborder_logo_to_motd
+  - manegron
+    - [e54cc6a] Merge pull request #129 from redBorder/improvement/#27550_add_redborder_logo_to_motd
+    - [2c36a6a] Add redborder logo and docs link to motd
+
 ## 7.3.0
 
   - Miguel Negrón
