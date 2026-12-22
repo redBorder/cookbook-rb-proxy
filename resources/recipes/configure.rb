@@ -108,6 +108,7 @@ end
 
 rbscanner_config 'Configure redborder-scanner' do
   scanner_nodes node.run_state['sensors_info_all']['scanner-sensor']
+  engine_group 'redborder-satellite'
   if scanner_nodes.any?
     action [:add]
   else
