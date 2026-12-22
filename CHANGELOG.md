@@ -1,6 +1,11 @@
 cookbook-rb-proxy CHANGELOG
 ===============
 
+## 7.5.0
+
+  - manegron
+    - [3a1432c] Add engine_group
+
 ## 7.4.0
 
   - Miguel Negrón
