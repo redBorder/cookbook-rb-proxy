@@ -1,6 +1,12 @@
 cookbook-rb-proxy CHANGELOG
 ===============
 
+## 7.6.0
+
+  - Juan Soto
+    - [7251004] Configure redborder-syslog2kafka and keep rsyslog local when it is enabled
+    - [3fe74a9] Add redborder-syslog2kafka service
+
 ## 7.5.0
 
   - manegron
