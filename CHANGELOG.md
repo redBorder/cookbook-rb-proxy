@@ -1,6 +1,13 @@
 cookbook-rb-proxy CHANGELOG
 ===============
 
+## 7.6.1
+
+  - Miguel Negrón
+    - [9ef258d] Merge pull request #131 from redBorder/feature/sbom
+  - manegron
+    - [9ef258d] Generate the SBOM and the vulnerability report of each release
+
 ## 7.6.0
 
   - Juan Soto
