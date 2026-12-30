@@ -13,6 +13,4 @@
 <%# along with redBorder. If not, see <http://www.gnu.org/licenses/>. %>
 <%####################################################################### %>
 Defaults:redborder !requiretty
-Defaults:redborder-monitor !requiretty, !syslog 
 redborder      ALL= NOPASSWD:SETENV: /usr/lib/redborder/bin/rb_wakeup_chef.sh, /usr/lib/redborder/bin/rb_disassociate.sh -f, /sbin/service chef-client restart
-redborder-monitor  ALL= NOPASSWD: /usr/lib/redborder/bin/rb_get_sensor.sh, /usr/lib/redborder/bin/cachestat.sh, /bin/nice -n 19 /usr/sbin/fping -p 1 -c 10 *, /usr/lib/redborder/bin/rb_mem.sh *
