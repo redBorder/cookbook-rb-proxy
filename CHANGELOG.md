@@ -1,6 +1,13 @@
 cookbook-rb-proxy CHANGELOG
 ===============
 
+## 7.7.3
+
+  - Miguel Negrón
+    - [ef2d6a9] Merge pull request #138 from redBorder/improvement/#28026_cookbook_sbom_deps
+  - manegron
+    - [170b906] Add the cookbook dependencies and the installed packages to the SBOM
+
 ## 7.7.2
 
   - Miguel Negrón
