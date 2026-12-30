@@ -1,6 +1,13 @@
 cookbook-rb-proxy CHANGELOG
 ===============
 
+## 7.7.2
+
+  - Miguel Negrón
+    - [a18383d] Merge pull request #137 from redBorder/improvement/#28023_actions_node24
+  - manegron
+    - [ec9795a] Update the pinned actions to their Node 24 versions
+
 ## 7.7.1
 
   - Miguel Negrón
