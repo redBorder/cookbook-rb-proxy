@@ -1,6 +1,13 @@
 cookbook-rb-proxy CHANGELOG
 ===============
 
+## 7.7.1
+
+  - Miguel Negrón
+    - [72f9780] Merge pull request #133 from redBorder/improvement/#27985_pin_ci_tools
+  - manegron
+    - [65727b5] Pin the CI tools and restrict the workflow token
+
 ## 7.7.0
 
   - Miguel Negrón
