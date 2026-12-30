@@ -1,6 +1,13 @@
 cookbook-rb-proxy CHANGELOG
 ===============
 
+## 7.7.0
+
+  - Miguel Negrón
+    - [023f156] Merge pull request #132 from redBorder/improvement/#27955_sudoers_monitor
+  - manegron
+    - [be3271c] Remove the sudoers entries of redborder-monitor
+
 ## 7.6.1
 
   - Miguel Negrón
